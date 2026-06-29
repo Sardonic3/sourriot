@@ -1,0 +1,13 @@
+{
+  "name": "Sour Riot",
+  "short_name": "Sour Riot",
+  "description": "Bold, small-batch craft pickles from Bengaluru. Bold brines, fierce flavours, zero apologies.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090A",
+  "theme_color": "#09090A",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
